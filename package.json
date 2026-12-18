@@ -1,0 +1,25 @@
+{
+  "name": "onboardr",
+  "displayName": "Onboardr",
+  "description": "Generate an onboarding guide for any codebase.",
+  "version": "0.0.1",
+  "engines": { "vscode": "^1.90.0" },
+  "main": "./out/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "onboardr.generateGuide",
+        "title": "Onboardr: Generate Onboarding Guide"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.4.0"
+  }
+}
