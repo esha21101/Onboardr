@@ -3,7 +3,9 @@
   "displayName": "Onboardr",
   "description": "Generate an onboarding guide for any codebase.",
   "version": "0.0.1",
-  "engines": { "vscode": "^1.90.0" },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
   "main": "./out/extension.js",
   "activationEvents": [],
   "contributes": {
@@ -11,6 +13,14 @@
       {
         "command": "onboardr.generateGuide",
         "title": "Onboardr: Generate Onboarding Guide"
+      },
+      {
+        "command": "onboardr.setApiKey",
+        "title": "Onboardr: Set Anthropic API Key"
+      },
+      {
+        "command": "onboardr.clearApiKey",
+        "title": "Onboardr: Clear Saved API Key"
       }
     ]
   },
@@ -18,8 +28,8 @@
     "compile": "tsc -p ./"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "@types/vscode": "^1.90.0",
-    "typescript": "^5.4.0"
+    "@types/node": "^20.19.43",
+    "@types/vscode": "^1.150.0",
+    "typescript": "^5.9.3"
   }
 }
